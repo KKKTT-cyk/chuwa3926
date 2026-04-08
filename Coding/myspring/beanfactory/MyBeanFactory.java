@@ -4,7 +4,6 @@ import java.util.*;
 import myspring.annotations.MyAutowired;
 import myspring.beans.BeanDefinition;
 import java.lang.reflect.Field;
-import myspring.annotations.MyAutowired;
 
 public class MyBeanFactory implements BeanFactory{
     private Map<String, Object> singletonObjects = new HashMap<>();

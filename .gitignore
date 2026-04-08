@@ -1,0 +1,34 @@
+# OS
+.DS_Store
+
+# Java build
+*.class
+target/
+build/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Spring config sensitive data
+application.properties
+application.yml
+application-*.yml
+application-*.properties
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.jks
+
+# Database / credentials
+*.db
+
+# Node (if exists)
+node_modules/
